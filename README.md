@@ -46,11 +46,11 @@ Many people struggle to stay organized and consistent with their daily routines.
 
 Daily Reset was created to provide a simple but effective system for helping users:
 
-- Plan each day
-- Stay productive
-- Track personal goals
-- Build positive habits
-- Improve consistency
+- Plan each day.
+- Stay productive.
+- Track personal goals.
+- Build positive habits.
+- Improve consistency.
 
 ---
 
